@@ -1,5 +1,12 @@
+# Maven
 target/
-.vscode/
 *.class
-*.log
+
+# VS Code
+.vscode/
+
+# macOS
 .DS_Store
+
+# Logs
+*.log
